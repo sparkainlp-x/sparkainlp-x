@@ -16,7 +16,7 @@ I build classical simulation toys that turn explicit assumptions into falsifiabl
 
 [Website](https://sparkainlpx.xyz) · [Zenodo — Spark AI Matrix](https://zenodo.org/records/23644437) · [SETIE white paper (repo copy)](https://github.com/sparkainlp-x/setie-holographic-symphonic-infinity-membrane/blob/main/WHITE_PAPER.md) · [LinkedIn](https://www.linkedin.com/in/jean-fran%C3%A7ois-brisson-41927b3a4) · [ORCID](https://orcid.org/0009-0000-9778-5374)
 
-> **SETIE v0.16.2** (20 Dec 2026, main `c5c0a6c`): journal-style manuscript `PAPER.md`, white paper, paired audit, water-medium avatar travel, and fail-closed audit — tests **79/79**. Zenodo DOI to be added here once the release is published and verified. No DOI is claimed until then.
+> **SETIE v0.16.2** (20 Dec 2026, main `a3ca67c`): journal-style manuscript `PAPER.md`, white paper, paired audit, water-medium avatar travel, fail-closed audit, and playable water avatar game (graded refraction 0.710 win, seed 42) — tests **82/82**. Zenodo DOI to be added here once the release is published and verified. No DOI is claimed until then.
 
 ---
 
@@ -38,7 +38,7 @@ I build classical simulation toys that turn explicit assumptions into falsifiabl
 
 | Project | Measured headline | Result |
 |---|---|---|
-| [**SETIE — Holographic Symphonic Infinity Membrane**](https://github.com/sparkainlp-x/setie-holographic-symphonic-infinity-membrane) | All laws joined + audit gates G1–G5 PASS (192 seeds/arm): junction carriers 0.835 > scattered 0.797 > clustered 0.345 at equal dose; paired C2 Δ+0.351 CI95 [0.338, 0.358] n=64; observer diff exactly 0.0; CHSH \|S\|=2.000, classical bound saturated, never violated; water avatar travel calm 0.748, latency ~38; fail-closed audit PASS calm 0.7325, latency 38 | **v0.16.2**, tests **79/79** · `c5c0a6c` |
+| [**SETIE — Holographic Symphonic Infinity Membrane**](https://github.com/sparkainlp-x/setie-holographic-symphonic-infinity-membrane) | All laws joined + audit gates G1–G5 PASS (192 seeds/arm): junction carriers 0.835 > scattered 0.797 > clustered 0.345 at equal dose; paired C2 Δ+0.351 CI95 [0.338, 0.358] n=64; observer diff exactly 0.0; CHSH \|S\|=2.000, classical bound saturated, never violated; water avatar travel calm 0.748, latency ~38; fail-closed audit PASS calm 0.7325, latency 38; water avatar game graded 0.710 win | **v0.16.2**, tests **82/82** · `a3ca67c` |
 | [**DNA × Euclid Scheduled Membrane**](https://github.com/sparkainlp-x/dna-euclid-scheduled-membrane) | Locality beats radius; crystallize event 95.8%; tight band mean 0.519 SD 0.042, not bimodal; paired margin +21%, unpaired AUC weak — FAIL kept | **10/10 + 10/10**, tests 18/18 · `dd63754` |
 | [**Joint Membrane Observer**](https://github.com/sparkainlp-x/joint-membrane-observer) | Age sets threshold, weakness sets ceiling; repair raises aged ceiling, does not buy back threshold | **10/10 + 10/10**, tests 25/25 · `c98a1a2` |
 | [**Awakening Membrane 2027**](https://github.com/sparkainlp-x/awakening-membrane-2027) | Just enough carriers f50=0.116; triad holds under resistance 0.806; shared reward 0.796 > proxy 0.286 | **10/10 + 10/10**, tests 10/10 · `a0bae5d` |
@@ -68,7 +68,7 @@ Frame-cities, karaoke, and the autonomous holographic fan extend the same laws t
 
 ## SETIE v0.16.2 audit — checkable numbers
 
-Manuscript `PAPER.md` + white paper, canonical parameters locked to code (C=4 membranes, 20×20 sites each, T=30, f=0.11, k_pin=3.0, G=3.0, sigma=0.03, rho=0.5, event ≥0.55 sustained 2 steps). Audit gates G1–G5 PASS, tests 79/79, main `c5c0a6c`:
+Manuscript `PAPER.md` + white paper, canonical parameters locked to code (C=4 membranes, 20×20 sites each, T=30, f=0.11, k_pin=3.0, G=3.0, sigma=0.03, rho=0.5, event ≥0.55 sustained 2 steps). Audit gates G1–G5 PASS, tests 82/82, main `a3ca67c`:
 
 1. Junction 0.835 vs scattered 0.797 vs clustered 0.345 (192 seeds/arm) — placement beats dose.
 2. Paired audit n=64: C2 dose-matched Δ+0.351 CI95 [0.338, 0.358]; C3 permuted-target Δ+0.373 CI95 [0.364, 0.377]; A4 uniform-schedule Δ+0.116 CI95 [0.108, 0.126]. Every headline delta carries CI + n.
