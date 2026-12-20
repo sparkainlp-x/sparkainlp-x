@@ -16,7 +16,7 @@ I build classical simulation toys that turn explicit assumptions into falsifiabl
 
 [Website](https://sparkainlpx.xyz) · [Zenodo — Spark AI Matrix](https://zenodo.org/records/23644437) · [SETIE white paper (repo copy)](https://github.com/sparkainlp-x/setie-holographic-symphonic-infinity-membrane/blob/main/WHITE_PAPER.md) · [LinkedIn](https://www.linkedin.com/in/jean-fran%C3%A7ois-brisson-41927b3a4) · [ORCID](https://orcid.org/0009-0000-9778-5374)
 
-> **SETIE v0.16.2** (20 Dec 2026, main `a3ca67c`): journal-style manuscript `PAPER.md`, white paper, paired audit, water-medium avatar travel, fail-closed audit, and playable water avatar game (graded refraction 0.710 win, seed 42) — tests **82/82**. Zenodo DOI to be added here once the release is published and verified. No DOI is claimed until then.
+> **SETIE v0.18.0** (20 Dec 2026, main `5cb9718`): v0.17 sensitivity map 6/8, S3/S5 FAILs kept; v0.18 mechanism 6/6, rho inert at canonical, distributional widening under flood; tests **90/90**, observer diff exactly 0.0. Zenodo DOI to be added here once the v0.18.0 release is published and verified. No DOI is claimed until then.
 
 ---
 
@@ -38,7 +38,7 @@ I build classical simulation toys that turn explicit assumptions into falsifiabl
 
 | Project | Measured headline | Result |
 |---|---|---|
-| [**SETIE — Holographic Symphonic Infinity Membrane**](https://github.com/sparkainlp-x/setie-holographic-symphonic-infinity-membrane) | All laws joined + audit gates G1–G5 PASS (192 seeds/arm): junction carriers 0.835 > scattered 0.797 > clustered 0.345 at equal dose; paired C2 Δ+0.351 CI95 [0.338, 0.358] n=64; observer diff exactly 0.0; CHSH \|S\|=2.000, classical bound saturated, never violated; water avatar travel calm 0.748, latency ~38; fail-closed audit PASS calm 0.7325, latency 38; water avatar game graded 0.710 win | **v0.16.2**, tests **82/82** · `a3ca67c` |
+| [**SETIE — Holographic Symphonic Infinity Membrane**](https://github.com/sparkainlp-x/setie-holographic-symphonic-infinity-membrane) | All laws joined + audit gates G1–G5 PASS (192 seeds/arm): junction carriers 0.835 > scattered 0.797 > clustered 0.345 at equal dose; paired C2 Δ+0.351 CI95 [0.338, 0.358] n=64; observer diff exactly 0.0; CHSH \|S\|=2.000, classical bound saturated, never violated; water avatar travel calm 0.748, latency ~38; fail-closed audit PASS calm 0.7325, latency 38; water avatar game graded 0.710 win; v0.17 sensitivity 6/8 FAILs kept; v0.18 mechanism 6/6 | **v0.18.0**, tests **90/90** · `5cb9718` |
 | [**DNA × Euclid Scheduled Membrane**](https://github.com/sparkainlp-x/dna-euclid-scheduled-membrane) | Locality beats radius; crystallize event 95.8%; tight band mean 0.519 SD 0.042, not bimodal; paired margin +21%, unpaired AUC weak — FAIL kept | **10/10 + 10/10**, tests 18/18 · `dd63754` |
 | [**Joint Membrane Observer**](https://github.com/sparkainlp-x/joint-membrane-observer) | Age sets threshold, weakness sets ceiling; repair raises aged ceiling, does not buy back threshold | **10/10 + 10/10**, tests 25/25 · `c98a1a2` |
 | [**Awakening Membrane 2027**](https://github.com/sparkainlp-x/awakening-membrane-2027) | Just enough carriers f50=0.116; triad holds under resistance 0.806; shared reward 0.796 > proxy 0.286 | **10/10 + 10/10**, tests 10/10 · `a0bae5d` |
@@ -66,15 +66,19 @@ Frame-cities, karaoke, and the autonomous holographic fan extend the same laws t
 - Seeded, reproducible, tests and notebooks in the repos. AGPL-3.0.
 - Philosophy you can run. Maths you can break.
 
-## SETIE v0.16.2 audit — checkable numbers
+## SETIE v0.18.0 audit — checkable numbers
 
-Manuscript `PAPER.md` + white paper, canonical parameters locked to code (C=4 membranes, 20×20 sites each, T=30, f=0.11, k_pin=3.0, G=3.0, sigma=0.03, rho=0.5, event ≥0.55 sustained 2 steps). Audit gates G1–G5 PASS, tests 82/82, main `a3ca67c`:
+Manuscript `PAPER.md` + white paper, canonical parameters locked to code (C=4 membranes, 20×20 sites each, T=30, f=0.11, k_pin=3.0, G=3.0, sigma=0.03, rho=0.5, event ≥0.55 sustained 2 steps). Audit gates G1–G5 PASS, tests 90/90, main `5cb9718`:
 
 1. Junction 0.835 vs scattered 0.797 vs clustered 0.345 (192 seeds/arm) — placement beats dose.
 2. Paired audit n=64: C2 dose-matched Δ+0.351 CI95 [0.338, 0.358]; C3 permuted-target Δ+0.373 CI95 [0.364, 0.377]; A4 uniform-schedule Δ+0.116 CI95 [0.108, 0.126]. Every headline delta carries CI + n.
 3. Passive observer changes the state by exactly 0.0, bit-identical. CHSH saturates the classical ceiling \|S\| = 2.000, never honestly violated; excess is Monte Carlo noise, flagged with its standard error.
 4. Water-medium avatar travel (classical toy): calm crystallized 0.748, latency ~38; graded refraction transmits, sharp reflects; no-portal / knowing-off event 0.
 5. Fail-closed audit PASS (seed 42): calm 0.7325, latency 38, silent/watched SHA-256 identical, append-only JSONL, exit-code gate.
+
+6. v0.17 sensitivity (210-cell grid, n=96/split): 6/8, S3/S5 FAIL kept; resistance steepest axis; observer diff exactly 0.0 in all 420 cell-splits.
+
+7. v0.18 mechanism (n=128/split): 6/6; rho trades correlation, not noise power; under flood common-mode noise is all-or-nothing, IQR ~28x wider at rho=1.
 
 **Specification caveat (§5.1, prominent):** frozen internal specifications are same-session; timing is not externally verifiable and no registered preregistration is claimed. The 192-seeds/arm + n=64 paired evidence is internal audit, not confirmatory — independent replication is invited (`REPLICATION_INVITE.md`, `REPRODUCIBILITY.md`). Historical FAILs stay in the permanent ledger. `fitness` and `higher_state` are declared ad hoc composite indices; components are always reported.
 
